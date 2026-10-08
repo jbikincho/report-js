@@ -1,0 +1,35 @@
+{
+  "name": "junit-html-report",
+  "version": "1.0.0",
+  "description": "Generate a self-contained HTML report from JUnit 5 XML results, with screenshots, failure logs and skip reasons.",
+  "main": "src/index.js",
+  "bin": {
+    "junit-report": "bin/junit-report.js"
+  },
+  "scripts": {
+    "report": "node bin/junit-report.js",
+    "serve": "node src/server.js",
+    "example": "node bin/junit-report.js example/surefire-reports -s example/screenshots -t \"Checkout UI tests\" -m \"Branch=main\" -m \"Browser=Chrome 129\" -o example/test-report.html",
+    "test": "node --test test/report.test.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "junit",
+    "junit5",
+    "test-report",
+    "html",
+    "surefire",
+    "gradle",
+    "screenshots",
+    "selenium"
+  ],
+  "license": "MIT"
+}
